@@ -6,7 +6,7 @@
       "hash": "sha256-vAKYw1ZSxv3STJs9UJy5mIBew+1pvvcx3pqZM82Jnz8="
     },
     "aarch64-darwin": {
-      "url": "https://downloads.cursor.com/production/35373c21b6adbc9abeeaff77fdc78e2c008ba8a2/darwin/arm64/Cursor-darwin-arm64.dmg",
+      "url": "https://downloads.cursor.com/production/35373c21b6adbc9abeeaff77fdc78e2c008ba8a2/darwin/arm64/GrokBuild-darwin-arm64.dmg",
       "hash": "sha256-EurB490AmGuaOrxtXk8Iy5WTDViKd6/EmEiTal4pd64="
     }
   }
