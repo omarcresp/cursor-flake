@@ -1,13 +1,13 @@
 {
-  "version": "3.33.23",
+  "version": "3.33.34",
   "sources": {
     "x86_64-linux": {
-      "url": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/linux/x64/Cursor-3.33.23-x86_64.AppImage",
-      "hash": "sha256-OUxFphI3ihFnW5zZQ0wxkWMbFzQhNcIPOaEMjmSuBDw="
+      "url": "https://downloads.cursor.com/production/da7d658efea8dca5259143d66fbb2bbf4d289fc2/linux/x64/Cursor-3.33.34-x86_64.AppImage",
+      "hash": "sha256-5GYkosuQm1DZCf+0sNpyDsYYIEh1swrtd6AQtJofwT0="
     },
     "aarch64-darwin": {
-      "url": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/darwin/arm64/GrokBuild-darwin-arm64.dmg",
-      "hash": "sha256-ANamx8suQahImpIgvNdYEspnMMEwA375PWvxruPGpSg="
+      "url": "https://downloads.cursor.com/production/da7d658efea8dca5259143d66fbb2bbf4d289fc2/darwin/arm64/GrokBuild-darwin-arm64.dmg",
+      "hash": "sha256-adwqefYhdSe46X1IYgiltYfk/tziD/rqBXcPaF/dlM8="
     }
   }
 }
